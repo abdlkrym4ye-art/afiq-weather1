@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>طقس خربة أفيق - ذمار</title>
-    
+
     <!-- الخطوط والأيقونات -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,9 +104,9 @@
             backdrop-filter: blur(8px);
         }
         @media (max-width: 500px) { .astro-widget { grid-template-columns: 1fr; } }
-        
+
         .astro-widget:hover { background: var(--bg-card-hover); box-shadow: 0 0 20px rgba(240, 192, 64, 0.3); transform: translateY(-2px); }
-        
+
         .astro-data-row { 
             display: flex; 
             justify-content: space-between; 
@@ -117,7 +117,7 @@
         }
         .astro-data-label { color: var(--text-secondary); }
         .astro-data-value { color: var(--accent-cyan); font-weight: 600; text-align: left; }
-        
+
         /* عبارة اضغط لمعرفة المزيد */
         .click-more {
             grid-column: 1 / -1;
@@ -156,7 +156,7 @@
         .section-title { font-size: 1.1rem; font-weight: 600; margin: 30px 0 14px; display: flex; align-items: center; gap: 8px; text-shadow: 0 1px 3px rgba(0,0,0,0.5); }
         .weather-grid { display: grid; grid-template-columns: 1.4fr 0.6fr; gap: 16px; align-items: start; }
         @media (max-width: 600px) { .weather-grid { grid-template-columns: 1fr; } }
-        
+
         .weather-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 20px; box-shadow: var(--shadow); backdrop-filter: blur(8px); transition: all 0.3s ease; }
         .weather-card.tomorrow-card { padding: 12px; opacity: 0.9; }
         .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border-color); }
@@ -169,7 +169,7 @@
         .temp-range { display: flex; justify-content: center; gap: 16px; margin-top: 8px; font-size: 0.85rem; color: var(--text-secondary); }
         .temp-range .min { color: var(--accent-blue); }
         .temp-range .max { color: var(--accent-gold); }
-        
+
         .details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
         .tomorrow-card .details-grid { grid-template-columns: 1fr; }
         .detail-item { display: flex; align-items: center; gap: 8px; background: rgba(19, 26, 38, 0.8); border-radius: 10px; padding: 8px 10px; font-size: 0.8rem; }
@@ -177,7 +177,7 @@
         .detail-item .detail-info { display: flex; flex-direction: column; }
         .detail-item .detail-label { color: var(--text-secondary); font-size: 0.65rem; margin-bottom: 2px; }
         .detail-item .detail-value { color: var(--text-primary); font-weight: 600; font-size: 0.8rem; }
-        
+
         /* المصادر العالمية */
         .sources-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
         @media (max-width: 600px) { .sources-grid { grid-template-columns: repeat(3, 1fr); } }
@@ -199,7 +199,7 @@
         .forecast-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
         .forecast-header h3 { font-size: 1.1rem; color: var(--accent-cyan); }
         .forecast-header .close-forecast { background: none; border: none; color: var(--text-secondary); font-size: 1.5rem; cursor: pointer; }
-        
+
         .forecast-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; overflow-x: auto; padding-bottom: 5px; }
         .forecast-row { 
             display: grid; grid-template-columns: 80px 90px 70px 60px 60px 70px 60px; 
@@ -211,7 +211,7 @@
         .forecast-row .f-date { color: var(--text-secondary); font-size: 0.7rem; }
         .forecast-row .f-val { text-align: center; font-weight: 600; }
         .forecast-row .f-val span { font-size: 0.65rem; color: var(--text-secondary); display: block; font-weight: normal; }
-        
+
         .line-chart-container { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 15px; margin-bottom: 15px; backdrop-filter: blur(8px); }
         .line-chart-container h4 { text-align: center; color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 10px; }
         .line-chart-wrapper { position: relative; height: 250px; width: 100%; }
@@ -226,7 +226,7 @@
             transition: all 0.3s; font-weight: 600;
         }
         .social-btn-main:hover { background: var(--bg-card-hover); transform: translateY(-3px); box-shadow: 0 5px 15px rgba(91, 192, 222, 0.2); }
-        
+
         .social-modal-links { display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
         .social-link { 
             display: flex; align-items: center; gap: 15px; 
@@ -301,15 +301,78 @@
         .modal-header-detail h2 { color: var(--accent-gold); }
         .modal-body-detail p { margin-bottom: 10px; font-size: 0.95rem; }
         .modal-body-detail strong { color: var(--accent-cyan); }
-        
+
+
+        .astro-view-switch{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+        .star-cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:18px}
+        .star-mini-card{background:linear-gradient(145deg,#1a2639,#111a2a);border:1px solid var(--border-color);border-radius:13px;padding:13px;cursor:pointer;transition:.2s}
+        .star-mini-card:hover{border-color:var(--accent-gold);transform:translateY(-2px)}
+        .star-mini-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+        .star-mini-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:rgba(240,192,64,.12);color:var(--accent-gold);font-size:1.15rem}
+        .star-mini-name{font-weight:800;color:var(--accent-cyan);font-size:1rem}
+        .star-mini-meta{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}
+        .star-mini-meta span,.detail-fact{display:block;background:rgba(0,0,0,.18);border:1px solid var(--border-color);border-radius:8px;padding:8px;font-size:.76rem;color:var(--text-secondary)}
+        .star-mini-meta b,.detail-fact strong{display:block;color:#fff;font-size:.83rem;margin-top:3px}
+        .qaran-note{font-size:.76rem;color:var(--text-secondary);line-height:1.7;margin-top:8px}
+        .detail-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+        .detail-fact small{display:block;color:var(--text-secondary);font-size:.75rem}
+        @media(max-width:420px){.star-cards-grid{grid-template-columns:1fr 1fr}.detail-facts{grid-template-columns:1fr 1fr}.star-mini-card{padding:10px}}
+
         .loading-state { text-align: center; padding: 40px 20px; color: var(--text-secondary); }
         .loading-state .spinner { width: 32px; height: 32px; border: 3px solid var(--border-color); border-top-color: var(--accent-cyan); border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 12px; }
         @keyframes spin { to { transform: rotate(360deg); } }
+
+/* ===== تحسينات الشريط العلوي والواجهة الزراعية والتوقعات ===== */
+.weather-ticker{overflow:hidden;position:relative;margin:0 0 14px;background:linear-gradient(90deg,#102b3b,#17364a,#102b3b);border:1px solid rgba(91,192,222,.45);border-radius:11px;padding:10px 0;box-shadow:0 5px 18px rgba(0,0,0,.22)}
+.weather-ticker .ticker-caption{position:absolute;right:10px;top:50%;transform:translateY(-50%);z-index:2;background:#f0c040;color:#14202b;border-radius:7px;padding:3px 8px;font-size:.72rem;font-weight:800}
+.ticker-track{display:flex;width:max-content;animation:tickerScroll 48s linear infinite;padding-right:105px}
+.weather-ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-text{white-space:nowrap;font-size:.82rem;font-weight:700;color:#f2f7fb;padding-left:55px}
+@keyframes tickerScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.astro-widget{display:block;padding:12px 14px;margin:14px 0;border-color:rgba(240,192,64,.55);cursor:pointer}
+.agri-compact-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.agri-compact-title{font-size:.95rem;font-weight:800;color:var(--accent-gold)}
+.agri-date{font-size:.72rem;color:var(--text-secondary)}
+.agri-compact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.agri-chip{min-width:0;background:rgba(8,15,25,.55);border:1px solid var(--border-color);border-radius:9px;padding:7px 8px}
+.agri-chip small{display:block;color:var(--text-secondary);font-size:.65rem;margin-bottom:2px}
+.agri-chip strong{display:block;color:var(--text-primary);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.agri-proverb{margin-top:8px;padding:8px 10px;border-right:3px solid var(--accent-gold);background:rgba(240,192,64,.08);border-radius:7px;font-size:.8rem;line-height:1.6;color:#fff}
+.agri-proverb small{display:block;color:var(--accent-gold);font-size:.66rem;margin-bottom:2px}
+.agri-more{text-align:center;color:var(--accent-cyan);font-size:.72rem;margin-top:7px}
+@media(max-width:420px){.agri-compact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ticker-text{font-size:.75rem}}
+.sources-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.source-btn{display:flex;flex-direction:column;gap:5px;min-height:100px;padding:9px 5px}
+.source-name{font-size:.76rem;line-height:1.3}
+.source-summary{font-size:.64rem;line-height:1.65;color:var(--text-secondary);font-weight:600;text-align:center}
+.source-summary b{color:var(--text-primary);font-size:.68rem}
+.forecast-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;overflow:visible}
+.forecast-day-card{background:linear-gradient(145deg,rgba(31,48,68,.96),rgba(18,27,41,.96));border:1px solid var(--border-color);border-radius:13px;padding:11px;min-width:0;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.forecast-day-top{display:flex;justify-content:space-between;align-items:center;gap:5px;border-bottom:1px solid var(--border-color);padding-bottom:7px;margin-bottom:8px}
+.forecast-day-name{font-weight:800;color:var(--accent-cyan);font-size:.82rem}
+.forecast-day-date{font-size:.66rem;color:var(--text-secondary)}
+.forecast-temp-pair{display:flex;justify-content:space-around;align-items:center;margin:7px 0 9px}
+.forecast-temp{font-size:1.25rem;font-weight:800;line-height:1.2;text-align:center}
+.forecast-temp small{display:block;font-size:.62rem;color:var(--text-secondary);font-weight:500}
+.forecast-metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.forecast-metric{background:rgba(4,12,22,.45);border-radius:7px;padding:6px;font-size:.7rem;display:flex;justify-content:space-between;gap:3px}
+.forecast-metric span{color:var(--text-secondary)}
+.forecast-metric b{color:var(--text-primary);white-space:nowrap}
+.line-chart-container{padding:13px}
+.line-chart-container h4{line-height:1.7}
+.line-chart-wrapper{height:300px}
+@media(max-width:600px){.sources-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.forecast-list{grid-template-columns:repeat(2,minmax(0,1fr))}.line-chart-wrapper{height:270px}}
+@media(max-width:350px){.forecast-list{grid-template-columns:1fr}}
+
     </style>
 </head>
 <body>
 
     <div class="container">
+        <div class="weather-ticker" aria-label="ملخص طقس الغد">
+            <span class="ticker-caption">طقس الغد</span>
+            <div class="ticker-track"><span class="ticker-text" id="tomorrowTickerText">جاري تحميل توقعات طقس الغد لخربة أفيق...</span><span class="ticker-text" id="tomorrowTickerTextClone" aria-hidden="true">جاري تحميل توقعات طقس الغد لخربة أفيق...</span></div>
+        </div>
         <div class="warning-container">
             <div class="daily-warning" id="warningBar">
                 <div class="warning-icon">⚠️</div>
@@ -334,17 +397,24 @@
             <div class="date-badge" id="currentDate">جاري تحميل التاريخ...</div>
         </div>
 
-        <!-- الشريط الفلكي الجديد (الموسع) -->
-        <div class="astro-widget" onclick="openAstroModal()">
-            <div class="astro-data-row"><span class="astro-data-label">التاريخ الهجري:</span><span class="astro-data-value" id="uiHijriDate">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">التاريخ الميلادي:</span><span class="astro-data-value" id="uiGregDate">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">الشهر الزراعي (السرياني):</span><span class="astro-data-value" id="uiSyriac">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">التقويم الصنعاني:</span><span class="astro-data-value" id="uiSanaani">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">منزلة الشمس:</span><span class="astro-data-value" id="uiMansion">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">معالم الزراعة:</span><span class="astro-data-value" id="uiMarkers">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">نجوم الزراعة (حضرموت):</span><span class="astro-data-value" id="uiHadhrami">...</span></div>
-            <div class="astro-data-row"><span class="astro-data-label">الفصل الفلكي اليمني:</span><span class="astro-data-value" id="uiSeason">...</span></div>
-            <div class="click-more">اضغط لمعرفة المزيد ⬇️</div>
+        <!-- بطاقة التقويم الزراعي المختصرة -->
+        <div class="astro-widget" onclick="openAstroModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAstroModal();}">
+            <div class="agri-compact-head">
+                <span class="agri-compact-title">🌱 التقويم الزراعي اليمني</span>
+                <span class="agri-date" id="agriTodayDate">اليوم</span>
+            </div>
+            <div class="agri-compact-grid">
+                <div class="agri-chip"><small>الشهر الزراعي</small><strong id="uiSyriac">...</strong></div>
+                <div class="agri-chip"><small>المنزلة الشمسية</small><strong id="uiMansion">...</strong></div>
+                <div class="agri-chip"><small>المعلم الزراعي</small><strong id="uiMarkers">...</strong></div>
+                <div class="agri-chip"><small>التقويم الحميري</small><strong id="uiHumairiDate">...</strong></div>
+                <div class="agri-chip"><small>التقويم الصنعاني</small><strong id="uiSanaani">...</strong></div>
+                <div class="agri-chip"><small>الفصل الزراعي</small><strong id="uiSeason">...</strong></div>
+                <div class="agri-chip"><small>التاريخ الهجري</small><strong id="uiHijriDate">...</strong></div>
+            </div>
+            <div class="agri-proverb"><small>📜 المثل الزراعي اليومي</small><span id="dailyAgriProverb">الصيف جمرة، والخريف تمرة.</span></div>
+            <div class="agri-more">اضغط لفتح التقويم الزراعي الكامل والأمثال والمعالم ⬇️</div>
+            <span id="uiGregDate" hidden></span><span id="uiHadhrami" hidden></span>
         </div>
 
         <div class="section-title">📅 توقعات اليوم والغد</div>
@@ -352,13 +422,14 @@
             <div class="loading-state" style="grid-column: 1/-1;"><div class="spinner"></div>جاري الاتصال بمركز البيانات...</div>
         </div>
 
-        <div class="section-title">🌍 المصادر العالمية (نماذج طقس مختلفة)</div>
+        <div class="section-title">🌍 مقارنة 5 نماذج أرصاد عالمية</div>
+        <div style="color:var(--text-secondary);font-size:.78rem;margin:-6px 0 12px;line-height:1.7;">البيانات من نماذج الطقس الأصلية عبر Open-Meteo، وليست توقعات من تطبيقات الشركات.</div>
         <div class="sources-grid" id="sourcesGrid">
-            <button class="source-btn" onclick="loadForecast('AccuWeather', 'ecmwf_ifs025', this)"><span class="source-name">AccuWeather</span></button>
-            <button class="source-btn" onclick="loadForecast('Ventusky', 'icon_seamless', this)"><span class="source-name">Ventusky</span></button>
-            <button class="source-btn" onclick="loadForecast('Meteoblue', 'gfs_seamless', this)"><span class="source-name">Meteoblue</span></button>
-            <button class="source-btn" onclick="loadForecast('طقس العرب', 'jma_seamless', this)"><span class="source-name">طقس العرب</span></button>
-            <button class="source-btn" onclick="loadForecast('Windy', 'best_match', this)"><span class="source-name">Windy</span></button>
+            <button class="source-btn" data-model="ecmwf_ifs025" onclick="loadForecast('ECMWF الأوروبي (IFS 0.25°)', 'ecmwf_ifs025', this)"><span class="source-name">🌍 ECMWF الأوروبي</span><span class="source-summary">جارٍ تحميل ملخص الغد...</span></button>
+            <button class="source-btn" data-model="icon_seamless" onclick="loadForecast('ICON الألماني', 'icon_seamless', this)"><span class="source-name">🇩🇪 ICON الألماني</span><span class="source-summary">جارٍ تحميل ملخص الغد...</span></button>
+            <button class="source-btn" data-model="ncep_gfs_seamless" onclick="loadForecast('GFS الأمريكي', 'ncep_gfs_seamless', this)"><span class="source-name">🇺🇸 GFS الأمريكي</span><span class="source-summary">جارٍ تحميل ملخص الغد...</span></button>
+            <button class="source-btn" data-model="jma_seamless" onclick="loadForecast('JMA الياباني', 'jma_seamless', this)"><span class="source-name">🇯🇵 JMA الياباني</span><span class="source-summary">جارٍ تحميل ملخص الغد...</span></button>
+            <button class="source-btn" data-model="cma_grapes_global" onclick="loadForecast('CMA GRAPES الصيني', 'cma_grapes_global', this)"><span class="source-name">🇨🇳 CMA GRAPES</span><span class="source-summary">جارٍ تحميل ملخص الغد...</span></button>
         </div>
 
         <div class="forecast-panel" id="forecastPanel">
@@ -367,9 +438,9 @@
                 <button class="close-forecast" onclick="closeForecast()">&times;</button>
             </div>
             <div class="forecast-list" id="forecastList"></div>
-            
+
             <div class="line-chart-container">
-                <h4>📈 منحنى درجات الحرارة (العظمى والصغرى) لـ 10 أيام</h4>
+                <h4>📈 مخطط الأيام العشرة: الحرارة والمحسوسة والرطوبة</h4>
                 <div class="line-chart-wrapper"><canvas id="lineChartCanvas"></canvas></div>
             </div>
         </div>
@@ -407,7 +478,7 @@
     <div class="modal-overlay" id="astroModal">
         <div class="modal-content">
             <button class="modal-close" onclick="closeModal('astroModal')">&times;</button>
-            
+
             <div class="astro-inner-header">
                 <h2>الدليل العملي للتعرف على نجوم المعالم الزراعية والمقارنات في اليمن</h2>
                 <p>إعداد الباحث: يحيى يحيى العنسي | الموروث الفلكي والزراعي</p>
@@ -440,13 +511,12 @@
             <!-- المقارنة القادمة / العداد -->
             <div class="qaran-hero">
                 <div class="qaran-info">
-                    <span class="qaran-badge"><i class="fa-solid fa-moon"></i> المقارنة القادمة الحالية</span>
-                    <h3 id="currentQaranTitle">قران حادي (11) - بادي</h3>
-                    <p><strong>التاريخ المتوقع:</strong> <span id="currentQaranDate">13 نوفمبر (تشرين ثاني)</span></p>
+                    <span class="qaran-badge"><i class="fa-solid fa-moon"></i> قران القمر بالثريا</span>
+                    <h3 id="currentQaranTitle">موعد القران القادم</h3>
+                    <p><strong>التاريخ الميلادي:</strong> <span id="currentQaranDate">يحسب عند فتح الصفحة</span></p><p><strong>التاريخ الهجري التقريبي:</strong> <span id="currentQaranHijri">—</span></p>
                     <p><strong>المنزلة الشرفية:</strong> السراب الأول (الغفر)</p>
-                    <div class="saying-box" id="currentQaranSaying">
-                        "قران حادي بادي.. أول البرد والصرام وربط المواشي"
-                    </div>
+                    <div class="saying-box" id="currentQaranSaying">القران هو عودة القمر إلى جوار عنقود الثريا، ودورته النجمية نحو 27 يوماً و7 ساعات و43 دقيقة.</div>
+                    <p class="qaran-note">تقدير دوري مبني على موعد مرجعي منشور؛ ليس رصداً فلكياً مباشراً، وقد يختلف وقت المشاهدة بحسب الموقع والظروف.</p>
                 </div>
                 <div class="countdown-container">
                     <div style="font-weight: 700; color: var(--accent-gold);"><i class="fa-solid fa-hourglass-half"></i> متبقي على ليلة المقارنة</div>
@@ -474,8 +544,13 @@
                 </div>
             </div>
 
-            <!-- الجدول -->
-            <div class="table-wrapper">
+            <div class="astro-view-switch" role="group" aria-label="طريقة عرض المعالم">
+                <button class="tab-btn active" id="viewCardsBtn" onclick="setAstroView('cards', this)"><i class="fa-solid fa-grip"></i> عرض البطاقات</button>
+                <button class="tab-btn" id="viewTableBtn" onclick="setAstroView('table', this)"><i class="fa-solid fa-table-list"></i> عرض الجدول</button>
+            </div>
+            <div id="starCards" class="star-cards-grid"></div>
+            <!-- الجدول التفصيلي -->
+            <div class="table-wrapper" id="starTableWrap" style="display:none">
                 <table id="calendarTable">
                     <thead>
                         <tr>
@@ -538,7 +613,7 @@
             { id: 3, name: "الإكليل", days: 13, startDate: "9 نوفمبر", rumie: "27 تشرين أول", humairi: "27 ذو الصراب الأول", sanaani: "27 الصراب", dawnRise: "الإكليل", eveRise: "عشاء التجمعين", desc: "أربعة كواكب متوسطة النور (رقم 3) على شكل مثلث قاعدته في الغرب.", season: "شتاء", qaran: "قران حادي (11 - بداية)", hadhrami: "27 الإكليل" },
             { id: 4, name: "القلب", days: 13, startDate: "22 نوفمبر", rumie: "9 تشرين ثاني", humairi: "1 ذو الهلة (الصراب الثاني)", sanaani: "1 الهلة", dawnRise: "القلب", eveRise: "عشاء التجمعين (الظلم الأول)", desc: "كوكب أحمر نير بين كوكبين خفيين (رقم 4).", season: "شتاء", qaran: "-", hadhrami: "9 القلب" },
             { id: 5, name: "الشولة", days: 13, startDate: "5 ديسمبر", rumie: "22 تشرين ثاني", humairi: "14 ذو الهلة", sanaani: "14 الهلة", dawnRise: "الشولة", eveRise: "عشاء الصلم (الظلم الثاني)", desc: "كوكبان معقوفان على صفة الشوكة (رقم 5).", season: "شتاء", qaran: "قران تاسع (9 - مدخل)", hadhrami: "22 الشولة" },
-            { id: 6, name: "النعايم", days: 13, startDate: "18 ديسمبر", rumie: "5 كانون أول", humairi: "1 ذو الأول", sanaani: "27 الهلة", dawnRise: "النعايم", eveRise: "عشاء العلب", desc: "ثمانية كواكب على شكل النعامة (رقم 6).", season: "شتاء", qaran: "-", hadhrami: "5 النعايم" },
+            { id: 6, name: "النعيم", days: 13, startDate: "18 ديسمبر", rumie: "5 كانون الأول", humairi: "5 ذو الأول", sanaani: "27 الهلة", dawnRise: "النعيم", eveRise: "عشاء العلب", desc: "ثمانية كواكب على هيئة النعامة (رقم 6).", season: "شتاء", qaran: "-", hadhrami: "5 النعيم" },
             { id: 7, name: "البلدة", days: 13, startDate: "31 ديسمبر", rumie: "18 كانون أول", humairi: "14 ذو الأول", sanaani: "1 الدباء", dawnRise: "البلدة", eveRise: "عشاء سهيل", desc: "رقعة خالية من النجوم بين النعايم وسعد الذابح (رقم 7).", season: "شتاء", qaran: "قران تاسع (9)", hadhrami: "18 البلدة" },
             { id: 8, name: "سعد الذابح", days: 13, startDate: "13 يناير", rumie: "31 كانون أول", humairi: "1 ذو الدباء", sanaani: "14 الدباء", dawnRise: "سعد الذابح", eveRise: "عشاء الروابع الأولى", desc: "كوكبان خفيان على شكل مثلث (رقم 8).", season: "ربيع", qaran: "-", hadhrami: "31 سعد الذابح" },
             { id: 9, name: "سعد بلع", days: 13, startDate: "26 يناير", rumie: "13 كانون ثاني", humairi: "14 ذو الدباء", sanaani: "27 الدباء", dawnRise: "سعد بلع", eveRise: "عشاء الروابع الثانية", desc: "ثلاثة نجوم صغار لا لمعة لها (رقم 9).", season: "ربيع", qaran: "قران سابع (7)", hadhrami: "13 سعد بلع" },
@@ -586,7 +661,7 @@
         const LAT = 14.5500;
         const LON = 44.5833;
         const TIMEZONE = 'Asia/Aden';
-        
+
         let dataCache = {};
         let lineChartInstance = null;
         let countdownInterval = null;
@@ -596,9 +671,9 @@
             const today = new Date();
             const currentMonth = today.getMonth() + 1; // 1-12
             const currentDay = today.getDate();
-            
+
             const monthNames = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
-            
+
             let currentStar = starsData[0];
 
             for (let i = 0; i < starsData.length; i++) {
@@ -606,9 +681,9 @@
                 const [dayStr, monthStr] = star.startDate.split(' ');
                 const day = parseInt(dayStr);
                 const monthIndex = monthNames.indexOf(monthStr);
-                
+
                 let startDate = new Date(today.getFullYear(), monthIndex, day);
-                
+
                 if (monthIndex > 9 && currentMonth < 4) {
                     startDate.setFullYear(today.getFullYear() - 1);
                 } else if (monthIndex < 4 && currentMonth > 9) {
@@ -635,7 +710,7 @@
             const today = new Date();
             const month = today.getMonth(); // 0-11
             const day = today.getDate();
-            
+
             const arbaeenSection = document.getElementById('arbaeenSection');
             let isArbaeen = false;
             let currentPhase = "";
@@ -643,7 +718,7 @@
             // الأربعينية تبدأ 25 ديسمبر وتنتهي 2 فبراير
             if ((month === 11 && day >= 25) || (month === 0 && day <= 31) || (month === 1 && day <= 2)) {
                 isArbaeen = true;
-                
+
                 if (month === 11 && day >= 25) currentPhase = "kawalih";
                 else if (month === 0 && day >= 4 && day <= 13) currentPhase = "tawalih";
                 else if (month === 0 && day >= 14 && day <= 23) currentPhase = "muwalih";
@@ -662,19 +737,40 @@
             }
         }
 
+        function setDailyAgriculturalProverb() {
+            // أمثال يمنية موثقة في مراجع التراث الزراعي؛ يتغير المثل يومياً بالتناوب.
+            const proverbs = [
+                'الصيف جمرة، والخريف تمرة.',
+                'إذا طلعت الثريا ازرع ما تشاء.',
+                'لا خير ولا شر حتى تمضي الروابع.',
+                'سيل الشامي يسقي كل ظامي.',
+                'لا تقل ثمرة وعاد من الخريف ليلة.',
+                'من سبقك بالذري، اسبقه بالقشب.'
+            ];
+            const dayIndex = Math.floor(new Date().setHours(0,0,0,0) / 86400000) % proverbs.length;
+            const el = document.getElementById('dailyAgriProverb');
+            if (el) el.textContent = proverbs[dayIndex];
+            const dateEl = document.getElementById('agriTodayDate');
+            if (dateEl) dateEl.textContent = getFormattedDate(new Date(), true);
+        }
+
         function initAstroWidget() {
             const today = new Date();
             const star = getCurrentStarData();
-            
+            setDailyAgriculturalProverb();
+
             // 1. التواريخ
             const hijriDate = new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(today);
             const gregDate = `${today.getDate()} ${today.toLocaleDateString('ar-EG', { month: 'long' })} ${today.getFullYear()} م`;
-            const syriacDate = star.rumie;
+            let syriacDate = star.rumie;
+            let humairiDate = star.humairi;
             const sanaaniDate = star.sanaani; // التقويم الصنعاني
+            if (today.getFullYear() === 2026 && today.getMonth() === 11) { syriacDate = `${today.getDate()-13} كانون الأول`; humairiDate = `${today.getDate()-13} ذو الأول`; }
 
             // 2. منزلة الشمس ومعالمها
             const mansionStr = `${String(star.id).padStart(2, '0')} ${star.name}`;
-            const markers = star.dawnRise;
+            let markers = star.eveRise.replace(/^عشاء\s*/, '');
+            if (today.getFullYear() === 2026 && today.getMonth() === 11 && today.getDate() >= 22 && today.getDate() <= 31) markers = `${today.getDate() - 21} العلب`;
             const hadhrami = star.hadhrami || "غير محدد";
 
             // 3. الفصل الفلكي اليمني
@@ -685,6 +781,7 @@
             document.getElementById('uiGregDate').innerText = gregDate;
             document.getElementById('uiSyriac').innerText = syriacDate;
             document.getElementById('uiSanaani').innerText = sanaaniDate;
+            document.getElementById('uiHumairiDate').innerText = humairiDate;
             document.getElementById('uiMansion').innerText = mansionStr;
             document.getElementById('uiMarkers').innerText = markers;
             document.getElementById('uiHadhrami').innerText = hadhrami;
@@ -701,6 +798,7 @@
             if (!document.getElementById('tableBody').innerHTML) {
                 renderTable(starsData);
             }
+            setAstroView('cards', document.getElementById('viewCardsBtn'));
             startCountdown();
         }
 
@@ -708,7 +806,7 @@
             document.getElementById(id).classList.add('active'); 
             document.body.style.overflow = 'hidden';
         }
-        
+
         function closeModal(id) { 
             document.getElementById(id).classList.remove('active'); 
             document.body.style.overflow = 'auto';
@@ -720,7 +818,7 @@
         function closeDetailModal() {
             document.getElementById('detailModal').classList.remove('active');
         }
-        
+
         window.onclick = function(event) { 
             if (event.target.classList.contains('modal-overlay') && event.target.id !== 'detailModal') { 
                 event.target.classList.remove('active'); 
@@ -730,14 +828,26 @@
         }
 
         // ================= الدليل الزراعي (الجدول والبحث) =================
+        function setAstroView(view, btn) {
+            document.getElementById('starCards').style.display = view === 'cards' ? 'grid' : 'none';
+            document.getElementById('starTableWrap').style.display = view === 'table' ? 'block' : 'none';
+            document.querySelectorAll('.astro-view-switch .tab-btn').forEach(b => b.classList.remove('active'));
+            if(btn) btn.classList.add('active');
+        }
         function renderTable(data) {
             const tbody = document.getElementById('tableBody');
+            const cards = document.getElementById('starCards');
             tbody.innerHTML = '';
-
+            cards.innerHTML = '';
             data.forEach(item => {
+                const icon = item.name === 'الثريا' ? 'fa-star' : item.season === 'شتاء' ? 'fa-snowflake' : item.season === 'ربيع' ? 'fa-seedling' : item.season === 'صيف' ? 'fa-sun' : 'fa-leaf';
+                const card = document.createElement('article');
+                card.className='star-mini-card'; card.tabIndex=0; card.setAttribute('role','button');
+                card.innerHTML=`<div class="star-mini-top"><span class="star-mini-icon"><i class="fa-solid ${icon}"></i></span><span class="season-tag">${item.season}</span></div><div class="star-mini-name">${item.id}. ${item.name}</div><div class="star-mini-meta"><span>بداية الحلول<b>${item.startDate}</b></span><span>المدة<b>${item.days} يوماً</b></span><span>الطالع فجراً<b>${item.dawnRise}</b></span><span>معلم العشاء<b>${item.eveRise.replace(/^عشاء\s*/,'')}</b></span></div>`;
+                card.onclick=()=>openDetailModal(item); card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetailModal(item);}}; cards.appendChild(card);
                 const tr = document.createElement('tr');
                 tr.onclick = () => openDetailModal(item);
-                
+
                 let seasonClass = 'season-winter';
                 if(item.season === 'ربيع') seasonClass = 'season-spring';
                 if(item.season === 'صيف') seasonClass = 'season-summer';
@@ -762,7 +872,7 @@
         }
 
         function filterSeason(season, btn) {
-            document.querySelectorAll('#astroModal .tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('#astroModal .filter-tabs .tab-btn').forEach(b => b.classList.remove('active'));
             if(btn) btn.classList.add('active');
 
             if(season === 'all') {
@@ -788,7 +898,7 @@
             document.getElementById('modalTitle').innerText = `منزلة ${item.name} (رقم ${item.id})`;
             const seasonEl = document.getElementById('modalSeason');
             seasonEl.innerText = `فصل ${item.season}`;
-            
+
             let seasonClass = 'season-winter';
             if(item.season === 'ربيع') seasonClass = 'season-spring';
             if(item.season === 'صيف') seasonClass = 'season-summer';
@@ -797,57 +907,50 @@
 
             const modalBody = document.getElementById('modalBody');
             modalBody.innerHTML = `
-                <p><strong>عدد الأيام:</strong> ${item.days} يومًا</p>
-                <p><strong>تاريخ بدء الحلول (ميلادي):</strong> ${item.startDate}</p>
-                <p><strong>التقويم الرومي (السرياني):</strong> ${item.rumie}</p>
-                <p><strong>التقويم الصنعاني:</strong> ${item.sanaani}</p>
-                <p><strong>المطالع الفجرية (معلم الزراع):</strong> ${item.dawnRise}</p>
-                <p><strong>المطالع وقت العشاء:</strong> ${item.eveRise}</p>
-                <p><strong>المقارنة الفلكية المقترنة:</strong> ${item.qaran}</p>
+                <div class="detail-facts">
+                    <div class="detail-fact"><small>🗓️ بدء الحلول</small><strong>${item.startDate}</strong></div>
+                    <div class="detail-fact"><small>⏳ مدة المنزلة</small><strong>${item.days} يوماً</strong></div>
+                    <div class="detail-fact"><small>🌅 الطالع فجراً</small><strong>${item.dawnRise}</strong></div>
+                    <div class="detail-fact"><small>🌱 معلم العشاء</small><strong>${item.eveRise}</strong></div>
+                    <div class="detail-fact"><small>📅 الرومي عند بداية الجدول</small><strong>${item.rumie}</strong></div>
+                    <div class="detail-fact"><small>📆 الصنعاني عند بداية الجدول</small><strong>${item.sanaani}</strong></div>
+                </div>
+                <p><strong>🌙 قران القمر بالثريا:</strong> ${item.qaran === '-' ? 'لا يوجد قران مسمى مسجل لهذه المنزلة في بيانات الجدول.' : item.qaran}</p>
                 <hr style="border-color: var(--border-color); margin: 15px 0;">
-                <p><strong>الوصف والشكل الفلكي:</strong> ${item.desc}</p>
+                <p><strong>⭐ الوصف الفلكي:</strong> ${item.desc}</p>
+                <p class="qaran-note">تواريخ التقويم المعروضة هنا هي بيانات بداية الفترة في الجدول، وليست بالضرورة تاريخ اليوم. التاريخ الهجري الشرعي يعتمد على ثبوت الهلال محلياً.</p>
             `;
             document.getElementById('detailModal').classList.add('active');
         }
 
+        function getNextQaranDate() {
+            // مرجع منشور: اقتران 24 فبراير 2026 قرابة 07:30 بتوقيت اليمن.
+            // الشهر القمري النجمي 27 يوماً و7 ساعات و43 دقيقة و11.5 ثانية.
+            const anchor = new Date('2026-02-24T07:30:00+03:00');
+            const cycle = (27*86400 + 7*3600 + 43*60 + 11.5) * 1000;
+            const now = new Date();
+            let n = Math.max(0, Math.floor((now-anchor)/cycle)+1);
+            let next = new Date(anchor.getTime()+n*cycle);
+            while(next<=now){n++;next=new Date(anchor.getTime()+n*cycle);}
+            return next;
+        }
         function startCountdown() {
             if(countdownInterval) clearInterval(countdownInterval);
-            
-            const targetDate = new Date();
-            let year = targetDate.getFullYear();
-            targetDate.setMonth(10); // November
-            targetDate.setDate(13);
-            targetDate.setHours(20, 0, 0);
-            
-            if(targetDate.getTime() < new Date().getTime()) {
-                targetDate.setFullYear(year + 1);
+            const targetDate=getNextQaranDate();
+            const dateText=new Intl.DateTimeFormat('ar-YE',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Aden'}).format(targetDate);
+            const hijriText=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Aden'}).format(targetDate);
+            document.getElementById('currentQaranTitle').innerText='المقارنة القادمة (تقدير حسابي)';
+            document.getElementById('currentQaranDate').innerText=dateText+'، '+new Intl.DateTimeFormat('ar-YE',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Aden'}).format(targetDate);
+            document.getElementById('currentQaranHijri').innerText=hijriText+' هـ (تقريبي)';
+            function update(){
+                const diff=Math.max(0,targetDate-new Date());
+                document.getElementById('days').innerText=String(Math.floor(diff/86400000)).padStart(2,'0');
+                document.getElementById('hours').innerText=String(Math.floor(diff/3600000)%24).padStart(2,'0');
+                document.getElementById('minutes').innerText=String(Math.floor(diff/60000)%60).padStart(2,'0');
+                document.getElementById('seconds').innerText=String(Math.floor(diff/1000)%60).padStart(2,'0');
+                if(targetDate-new Date()<=0){clearInterval(countdownInterval);startCountdown();}
             }
-
-            function update() {
-                const now = new Date();
-                const diff = targetDate - now;
-
-                if (diff <= 0) {
-                    document.getElementById('days').innerText = "00";
-                    document.getElementById('hours').innerText = "00";
-                    document.getElementById('minutes').innerText = "00";
-                    document.getElementById('seconds').innerText = "00";
-                    return;
-                }
-
-                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-                const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
-                const m = Math.floor((diff / 1000 / 60) % 60);
-                const s = Math.floor((diff / 1000) % 60);
-
-                document.getElementById('days').innerText = d < 10 ? '0' + d : d;
-                document.getElementById('hours').innerText = h < 10 ? '0' + h : h;
-                document.getElementById('minutes').innerText = m < 10 ? '0' + m : m;
-                document.getElementById('seconds').innerText = s < 10 ? '0' + s : s;
-            }
-
-            update();
-            countdownInterval = setInterval(update, 1000);
+            update();countdownInterval=setInterval(update,1000);
         }
 
         // ================= الطقس =================
@@ -905,20 +1008,50 @@
         async function fetchData(model = 'best_match') {
             if (dataCache[model]) return dataCache[model];
             let apiModel = model === 'ecmwf_ifs04' ? 'ecmwf_ifs025' : model;
-            
-            const url = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,weather_code,dew_point_2m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max,wind_speed_10m_max,wind_direction_10m_dominant,relative_humidity_2m_max,relative_humidity_2m_min,dew_point_2m_max,apparent_temperature_max&timezone=${TIMEZONE}&forecast_days=10&wind_speed_unit=ms&models=${apiModel}`;
-            
+
+            const url = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,wind_direction_10m,weather_code,dew_point_2m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max,wind_speed_10m_max,wind_direction_10m_dominant,relative_humidity_2m_mean,relative_humidity_2m_max,relative_humidity_2m_min,dew_point_2m_max,apparent_temperature_max,apparent_temperature_min&timezone=${TIMEZONE}&forecast_days=10&wind_speed_unit=ms&models=${apiModel}`;
+
             const response = await fetch(url);
             if (!response.ok) throw new Error('فشل الاتصال');
             const data = await response.json();
-            
+
             if (!data.daily.apparent_temperature_max) data.daily.apparent_temperature_max = [...data.daily.temperature_2m_max];
-            
+
             dataCache[model] = data;
             return data;
         }
 
+        function updateTomorrowTicker(data) {
+            const d = data.daily;
+            const date = new Date(d.time[1] + 'T00:00:00');
+            const day = getDayName(date);
+            const max = Math.round(d.temperature_2m_max[1]);
+            const min = Math.round(d.temperature_2m_min[1]);
+            const feels = Math.round(d.apparent_temperature_max?.[1] ?? d.temperature_2m_max[1]);
+            const humidity = Math.round(d.relative_humidity_2m_mean?.[1] ?? ((d.relative_humidity_2m_max[1] + d.relative_humidity_2m_min[1]) / 2));
+            const message = `غداً ${day} في خربة أفيق: العظمى ${max}° | الصغرى ${min}° | المحسوسة ${feels}° | الرطوبة ${humidity}%   ✦   `;
+            ['tomorrowTickerText','tomorrowTickerTextClone'].forEach(id => { const el=document.getElementById(id); if(el) el.textContent=message; });
+        }
+
+        async function populateModelSummaries() {
+            const buttons = [...document.querySelectorAll('.source-btn[data-model]')];
+            await Promise.allSettled(buttons.map(async btn => {
+                const model = btn.dataset.model;
+                const summary = btn.querySelector('.source-summary');
+                try {
+                    const data = await fetchData(model);
+                    const d = data.daily;
+                    const max = Math.round(d.temperature_2m_max[1]);
+                    const min = Math.round(d.temperature_2m_min[1]);
+                    const feels = Math.round(d.apparent_temperature_max?.[1] ?? d.temperature_2m_max[1]);
+                    const hum = Math.round(d.relative_humidity_2m_mean?.[1] ?? ((d.relative_humidity_2m_max[1]+d.relative_humidity_2m_min[1])/2));
+                    summary.innerHTML = `<b>غداً</b><br>▲ ${max}°　▼ ${min}°<br>محسوسة ${feels}°<br>رطوبة ${hum}%`;
+                } catch (e) { summary.textContent = 'تعذر جلب النموذج'; }
+            }));
+        }
+
         function renderCards(data) {
+            updateTomorrowTicker(data);
             const grid = document.getElementById('weatherGrid');
             const current = data.current;
             const daily = data.daily;
@@ -926,8 +1059,8 @@
             const todayInfo = getWeatherInfo(daily.weather_code[0]).split(' ');
             const todayIcon = todayInfo[0];
             const todayDesc = todayInfo.slice(1).join(' ');
-            const todayHum = Math.round((daily.relative_humidity_2m_max[0] + daily.relative_humidity_2m_min[0]) / 2);
-            
+            const todayHum = Math.round(current.relative_humidity_2m ?? daily.relative_humidity_2m_mean?.[0] ?? ((daily.relative_humidity_2m_max[0] + daily.relative_humidity_2m_min[0]) / 2));
+
             const todayMin = Math.round(daily.temperature_2m_min[0]);
             const todayDayName = getDayName(new Date());
 
@@ -938,8 +1071,8 @@
             const tomInfo = getWeatherInfo(daily.weather_code[1]).split(' ');
             const tomIcon = tomInfo[0];
             const tomDesc = tomInfo.slice(1).join(' ');
-            const tomHum = Math.round((daily.relative_humidity_2m_max[1] + daily.relative_humidity_2m_min[1]) / 2);
-            
+            const tomHum = Math.round(daily.relative_humidity_2m_mean?.[1] ?? ((daily.relative_humidity_2m_max[1] + daily.relative_humidity_2m_min[1]) / 2));
+
             const tomMin = Math.round(daily.temperature_2m_min[1]);
             const tomDayName = getDayName(new Date(Date.now() + 86400000));
 
@@ -963,8 +1096,9 @@
                     </div>
                     <div class="details-grid">
                         <div class="detail-item"><span class="detail-icon">💨</span><div class="detail-info"><span class="detail-label">الرياح</span><span class="detail-value">${Math.round(daily.wind_speed_10m_max[0])} م/ث ${getWindDirection(daily.wind_direction_10m_dominant[0])}</span></div></div>
-                        <div class="detail-item"><span class="detail-icon">💧</span><div class="detail-info"><span class="detail-label">الرطوبة</span><span class="detail-value">${todayHum}%</span></div></div>
-                        <div class="detail-item"><span class="detail-icon">🌡️</span><div class="detail-info"><span class="detail-label">نقطة الندى</span><span class="detail-value">${Math.round(current.dew_point_2m)}°C</span></div></div>
+                        <div class="detail-item"><span class="detail-icon">🌡️</span><div class="detail-info"><span class="detail-label">الحرارة المحسوسة</span><span class="detail-value">${Math.round(current.apparent_temperature ?? current.temperature_2m)}°C</span></div></div>
+                        <div class="detail-item"><span class="detail-icon">💧</span><div class="detail-info"><span class="detail-label">الرطوبة الحالية</span><span class="detail-value">${todayHum}%</span></div></div>
+                        <div class="detail-item"><span class="detail-icon">💦</span><div class="detail-info"><span class="detail-label">نقطة الندى (درجة التكثف)</span><span class="detail-value">${Math.round(current.dew_point_2m)}°C</span></div></div>
                         <div class="detail-item"><span class="detail-icon">🌧️</span><div class="detail-info"><span class="detail-label">احتمال المطر</span><span class="detail-value">${daily.precipitation_probability_max[0] || 0}%</span></div></div>
                     </div>
                 </div>
@@ -984,7 +1118,9 @@
                     </div>
                     <div class="details-grid">
                         <div class="detail-item"><span class="detail-icon">💨</span><div class="detail-info"><span class="detail-label">الرياح</span><span class="detail-value">${Math.round(daily.wind_speed_10m_max[1])} م/ث ${getWindDirection(daily.wind_direction_10m_dominant[1])}</span></div></div>
-                        <div class="detail-item"><span class="detail-icon">💧</span><div class="detail-info"><span class="detail-label">الرطوبة</span><span class="detail-value">${tomHum}%</span></div></div>
+                        <div class="detail-item"><span class="detail-icon">🌡️</span><div class="detail-info"><span class="detail-label">الحرارة المحسوسة العظمى</span><span class="detail-value">${Math.round(daily.apparent_temperature_max?.[1] ?? daily.temperature_2m_max[1])}°C</span></div></div>
+                        <div class="detail-item"><span class="detail-icon">💧</span><div class="detail-info"><span class="detail-label">الرطوبة المتوسطة</span><span class="detail-value">${tomHum}%</span></div></div>
+                        <div class="detail-item"><span class="detail-icon">💦</span><div class="detail-info"><span class="detail-label">نقطة الندى العظمى</span><span class="detail-value">${Math.round(daily.dew_point_2m_max?.[1] ?? current.dew_point_2m)}°C</span></div></div>
                     </div>
                 </div>
             `;
@@ -997,9 +1133,9 @@
             const panel = document.getElementById('forecastPanel');
             const list = document.getElementById('forecastList');
             const title = document.getElementById('forecastTitle');
-            
+
             panel.classList.add('visible');
-            title.innerText = `توقعات 10 أيام — ${sourceName}`;
+            title.innerText = `توقعات 10 أيام -- ${sourceName}`;
             list.innerHTML = '<div style="text-align:center;padding:20px;color:var(--text-secondary);">جاري جلب البيانات...</div>';
 
             try {
@@ -1011,28 +1147,31 @@
                     const dateObj = new Date(daily.time[i] + 'T00:00:00');
                     const dayName = i === 0 ? 'اليوم' : (i === 1 ? 'غداً' : getDayName(dateObj));
                     const dateStr = getFormattedDate(dateObj, true);
-                    
+
                     const maxTemp = Math.round(daily.temperature_2m_max[i]);
                     const minTemp = Math.round(daily.temperature_2m_min[i]);
-                    const appTemp = Math.round(daily.apparent_temperature_max[i]);
-                    const hum = Math.round((daily.relative_humidity_2m_max[i] + daily.relative_humidity_2m_min[i]) / 2);
-                    const dew = Math.round(daily.dew_point_2m_max[i]);
+                    const appTemp = Math.round(daily.apparent_temperature_max?.[i] ?? daily.temperature_2m_max[i]);
+                    const hum = Math.round(daily.relative_humidity_2m_mean?.[i] ?? ((daily.relative_humidity_2m_max[i] + daily.relative_humidity_2m_min[i]) / 2));
+                    const dew = Math.round(daily.dew_point_2m_max?.[i] ?? 0);
                     const wind = Math.round(daily.wind_speed_10m_max[i]);
                     const icon = getWeatherInfo(daily.weather_code[i]).split(' ')[0];
 
+                    const windDir = getWindDirection(daily.wind_direction_10m_dominant?.[i] ?? 0);
                     html += `
-                        <div class="forecast-row">
-                            <div>
-                                <div class="f-day">${dayName} ${icon}</div>
-                                <div class="f-date">${dateStr}</div>
+                        <article class="forecast-day-card">
+                            <div class="forecast-day-top"><span class="forecast-day-name">${dayName} ${icon}</span><span class="forecast-day-date">${dateStr}</span></div>
+                            <div class="forecast-temp-pair">
+                                <div class="forecast-temp" style="color:var(--accent-gold)">${maxTemp}°<small>العظمى</small></div>
+                                <div class="forecast-temp" style="color:var(--accent-blue)">${minTemp}°<small>الصغرى</small></div>
                             </div>
-                            <div class="f-val" style="color: var(--accent-gold);">${maxTemp}° <span>العظمى</span></div>
-                            <div class="f-val" style="color: var(--accent-blue);">${minTemp}° <span>الصغرى</span></div>
-                            <div class="f-val" style="color: #e74c3c;">${appTemp}° <span>المحسوسة</span></div>
-                            <div class="f-val">${hum}% <span>الرطوبة</span></div>
-                            <div class="f-val">${dew}° <span>التكثيف</span></div>
-                            <div class="f-val">${wind} <span>الرياح</span></div>
-                        </div>
+                            <div class="forecast-metrics">
+                                <div class="forecast-metric"><span>🌡️ المحسوسة</span><b>${appTemp}°</b></div>
+                                <div class="forecast-metric"><span>💧 الرطوبة</span><b>${hum}%</b></div>
+                                <div class="forecast-metric"><span>💨 الرياح</span><b>${wind} م/ث</b></div>
+                                <div class="forecast-metric"><span>🧭 الاتجاه</span><b>${windDir}</b></div>
+                                <div class="forecast-metric"><span>💦 نقطة الندى</span><b>${dew}°</b></div>
+                            </div>
+                        </article>
                     `;
                 }
                 list.innerHTML = html;
@@ -1046,16 +1185,20 @@
                     data: {
                         labels: labels,
                         datasets: [
-                            { label: 'العظمى', data: daily.temperature_2m_max.map(t => Math.round(t)), borderColor: '#f0c040', backgroundColor: 'rgba(240, 192, 64, 0.1)', borderWidth: 2, tension: 0.4, fill: true, pointBackgroundColor: '#f0c040' },
-                            { label: 'الصغرى', data: daily.temperature_2m_min.map(t => Math.round(t)), borderWidth: 2, tension: 0.4, fill: true, pointBackgroundColor: '#4a90d9', borderColor: '#4a90d9', backgroundColor: 'rgba(74, 144, 217, 0.1)' }
+                            { label: 'العظمى °', data: daily.temperature_2m_max.map(t => Math.round(t)), yAxisID: 'yTemp', borderColor: '#f0c040', backgroundColor: 'rgba(240,192,64,.10)', borderWidth: 2.5, tension: .38, fill: true, pointRadius: 3, pointHoverRadius: 6 },
+                            { label: 'الصغرى °', data: daily.temperature_2m_min.map(t => Math.round(t)), yAxisID: 'yTemp', borderColor: '#55a8ed', backgroundColor: 'rgba(85,168,237,.06)', borderWidth: 2.5, tension: .38, fill: false, pointRadius: 3, pointHoverRadius: 6 },
+                            { label: 'المحسوسة °', data: (daily.apparent_temperature_max || daily.temperature_2m_max).map(t => Math.round(t)), yAxisID: 'yTemp', borderColor: '#ee8065', borderDash: [5,4], borderWidth: 2, tension: .35, fill: false, pointRadius: 2 },
+                            { label: 'الرطوبة %', data: daily.relative_humidity_2m_mean?.map(t => Math.round(t)) || daily.relative_humidity_2m_max.map((t,i)=>Math.round((t+daily.relative_humidity_2m_min[i])/2)), yAxisID: 'yHumidity', borderColor: '#42c6b5', borderWidth: 2, tension: .35, fill: false, pointRadius: 2 }
                         ]
                     },
                     options: {
                         responsive: true, maintainAspectRatio: false,
-                        plugins: { legend: { labels: { color: '#e8edf5', font: { family: 'Cairo' } } } },
+                        interaction: { mode: 'index', intersect: false },
+                        plugins: { legend: { position: 'bottom', labels: { color: '#e8edf5', font: { family: 'Cairo', size: 11 }, usePointStyle: true, boxWidth: 8 } }, tooltip: { rtl: true, titleFont: { family: 'Cairo' }, bodyFont: { family: 'Cairo' } } },
                         scales: {
-                            x: { ticks: { color: '#8b9bb4', font: { family: 'Cairo' } }, grid: { display: false } },
-                            y: { ticks: { color: '#8b9bb4', font: { family: 'Cairo' } }, grid: { color: 'rgba(255,255,255,0.05)' } }
+                            x: { ticks: { color: '#b4c2d5', font: { family: 'Cairo', size: 10 } }, grid: { display: false } },
+                            yTemp: { type: 'linear', position: 'left', title: { display: true, text: 'الحرارة °م', color: '#f0c040', font: { family: 'Cairo' } }, ticks: { color: '#b4c2d5' }, grid: { color: 'rgba(255,255,255,.06)' } },
+                            yHumidity: { type: 'linear', position: 'right', min: 0, max: 100, title: { display: true, text: 'الرطوبة %', color: '#42c6b5', font: { family: 'Cairo' } }, ticks: { color: '#42c6b5', callback: value => value + '%' }, grid: { drawOnChartArea: false } }
                         }
                     }
                 });
@@ -1074,10 +1217,11 @@
             document.getElementById('currentDate').innerText = getFormattedDate(new Date());
             loadTextFiles();
             initAstroWidget();
-            
+
             try {
                 const data = await fetchData('best_match');
                 renderCards(data);
+                populateModelSummaries();
             } catch (err) {
                 document.getElementById('weatherGrid').innerHTML = `<div style="text-align:center;padding:20px;color:#e74c3c;grid-column:1/-1;">⚠️ تعذر الاتصال بخادم الطقس.</div>`;
             }
